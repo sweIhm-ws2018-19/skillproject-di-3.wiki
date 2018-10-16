@@ -2,11 +2,10 @@ __FORCETOC__
 Wiki-Seite des Teams Di-3
 
 =Praktikumsaufgaben=
-==Issueverzeichnis==
-# [[Quelltext zu Praktikum 2 / Aufgabe 4]][https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1 Issue]<extern>
-# [https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/2 Issue]: Beschreibung
-# Issue: Beschreibung
-# Issue: Beschreibung
+==Issue-Verzeichnis==
+# [[Pr2Ex4:Quelltext]]:[https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1 Issue](extern)
+# [[Pr2Ex5:Objektdiagramm]]:[https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/2 Issue](extern)
+# [[PrXExX:Aufgabenbezeichnung]]:["https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/2" Issue-Link](extern)
 
 =SCRUM-Sprints=
 # Sprint 1: Beschreibung
