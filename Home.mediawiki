@@ -1,0 +1,15 @@
+Welcome to the skillproject-di-3 wiki!
+
+__forcetoc__
+
+==Praktikumsaufgaben==
+# Issue: Beschreibung
+# Issue: Beschreibung
+# Issue: Beschreibung
+# Issue: Beschreibung
+
+==SCRUM-Sprints==
+# Sprint 1: Beschreibung
+# Sprint 2: Beschreibung
+# Sprint 3: Beschreibung
+# Sprint 4: Beschreibung
