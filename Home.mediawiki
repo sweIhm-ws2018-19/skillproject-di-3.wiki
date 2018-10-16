@@ -1,7 +1,3 @@
-Welcome to the skillproject-di-3 wiki!
-
-__FORCETOC__ 
-
 ==Praktikumsaufgaben==
 # Issue: Beschreibung
 # Issue: Beschreibung
