@@ -3,9 +3,8 @@ Wiki-Seite des Teams Di-3
 
 =Praktikumsaufgaben=
 ==Issue-Verzeichnis==
-# [[Pr2Ex4:Quelltext]]<small>[https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1](extern)</small>
-# [[Pr2Ex5:Objektdiagramm]]:[https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/2 Issue](extern)
-# [[PrXExX:Aufgabenbezeichnung]]:["https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/2" Issue-Link](extern)
+# [[Pr2Ex4:Quelltext]] [https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1 zum Issue<extern>]
+# [[Pr2Ex5:Objektdiagramm]] [https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/2 zum Issue<extern>]
 
 =SCRUM-Sprints=
 # Sprint 1: Beschreibung
