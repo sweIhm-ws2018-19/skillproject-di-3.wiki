@@ -1,6 +1,9 @@
+=Wiki-Seite des Teams Di-3=
+
 ==Praktikumsaufgaben==
-# [https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1 | Issue:] Beschreibung
-# [[https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/2 | Issue:]] Beschreibung
+===Issueverzeichnis===
+# [https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1 Issue]: Beschreibung
+# [https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/2 Issue]: Beschreibung
 # Issue: Beschreibung
 # Issue: Beschreibung
 
