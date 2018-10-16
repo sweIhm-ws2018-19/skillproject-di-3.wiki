@@ -1,13 +1,13 @@
-=Wiki-Seite des Teams Di-3=
+Wiki-Seite des Teams Di-3
 
-==Praktikumsaufgaben==
-===Issueverzeichnis===
+=Praktikumsaufgaben=
+==Issueverzeichnis==
 # [https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1 Issue]: Beschreibung
 # [https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/2 Issue]: Beschreibung
 # Issue: Beschreibung
 # Issue: Beschreibung
 
-==SCRUM-Sprints==
+=SCRUM-Sprints=
 # Sprint 1: Beschreibung
 # Sprint 2: Beschreibung
 # Sprint 3: Beschreibung
