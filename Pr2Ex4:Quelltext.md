@@ -1,4 +1,7 @@
 Praktikum 2, Aufgabe 4 // Source Code für ein gegebenes Klassendiagramm
+
+Assignee: Nikoliai // Reviewer: Uhrig
+
 ```
 public class Konto {
     private String bezeichnung;
