@@ -1,9 +1,10 @@
-Praktikum 2, Aufgabe 4 // Source Code für ein gegebenes Klassendiagramm
-
-Assignee: Nikoliai // Reviewer: Uhrig // [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1)
-
+# Praktikum 2, Aufgabe 4
+## Source Code für ein gegebenes Klassendiagramm 
 Abgelegt unter: [Git Repository](https://github.com/sweIhm-ws2018-19/skillproject-di-3/tree/master/UML/pr2Ex4)
 
+Assignee: Nikoliai // Reviewer: Uhrig
+
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1)
 ```
 public class Konto {
     private String bezeichnung;
