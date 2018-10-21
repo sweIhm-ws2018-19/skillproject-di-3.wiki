@@ -1,6 +1,6 @@
 Praktikum 2, Aufgabe 4 // Source Code für ein gegebenes Klassendiagramm
 
-Assignee: Nikoliai // Reviewer: Uhrig // [https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1 zum Issue]
+Assignee: Nikoliai // Reviewer: Uhrig // [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1)
 
 Abgelegt unter: [Git Repository](https://github.com/sweIhm-ws2018-19/skillproject-di-3/tree/master/UML/pr2Ex4)
 
