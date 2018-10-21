@@ -7,26 +7,60 @@ Assignee: Nikoliai // Reviewer: Uhrig
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1)
 ```
 public class Konto {
+
     private String bezeichnung;
-    
+
     public Geldbetrag saldo();
+
     public Geldbetrag (Geldbetrag betrag);
-    private Kunde [] zeichnungsberechtigter;
+
+    private Kunde[] zeichnungsberechtigter;
+
+    public Konto(Kunde[] zeichnungsberechtigter) {
+
+        if (zeichnungsberechtigter.length <= 0) {
+            System.out.println("Es muss mindestens ein Zeichungsberechtigter existieren.");
+            System.exit(0);
+        }
+        this.zeichnungsberechtigter = zeichnungsberechtigter;
+    }
 }
 
 public abstract class Kunde {
-    private Konto [] konto;
+
+    private Konto[] konto;
+
+    public Kunde(Konto[] konto) {
+        if (konto.length <= 0) {
+            System.out.println("Es muss mindestens ein Konto existieren.");
+            System.exit(0);
+        }
+        this.konto = konto;
+    }
 }
 
 public class Privatkunde extends Kunde {
+
     private String vorname;
     private String nachname;
     private Adresse postAdresse;
+
+    public Privatkunde(Konto[] konto, Adresse postAdresse) {
+        super(konto);
+        this.postAdresse = postAdresse;
+    }
 }
 
 public class Geschaeftskunde extends Kunde {
+
     private String firmenname;
     private Adresse domizilAdresse;
+
+    public Geschaeftskunde(Konto[] konto, Adresse domizilAdresse) {
+        super(konto);
+        this.domizilAdresse = domizilAdresse;
+    }
+
 }
 
 public class Adresse {
@@ -36,6 +70,7 @@ public class Adresse {
     private String ort;
 
     Privatkunde[] privatkunde;
-    Geschaeftskunde[] geschaeftskunde;  
+    Geschaeftskunde[] geschaeftskunde;
+    
 }
 ```
