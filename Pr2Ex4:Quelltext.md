@@ -38,8 +38,10 @@ public class Privatkunde extends Kunde {
     private String nachname;
     private Adresse postAdresse;
 
-    public Privatkunde(Konto[] konto, Adresse postAdresse) {
+    public Privatkunde(Konto[] konto, String vorname, String nachname, Adresse postAdresse) {
         super(konto);
+        this.vorname = vorname;
+        this.nachname = nachname;
         this.postAdresse = postAdresse;
     }
 }
@@ -48,8 +50,9 @@ public class Geschaeftskunde extends Kunde {
     private String firmenname;
     private Adresse domizilAdresse;
 
-    public Geschaeftskunde(Konto[] konto, Adresse domizilAdresse) {
+    public Geschaeftskunde(Konto[] konto, String firmenname, Adresse domizilAdresse) {
         super(konto);
+        this.firmenname = firmenname;
         this.domizilAdresse = domizilAdresse;
     }
 }
