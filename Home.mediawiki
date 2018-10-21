@@ -6,7 +6,7 @@ Wiki-Seite des Teams Di-3
 # [[Pr2Ex4:Quelltext]]
 # [[Pr2Ex5:Objektdiagramm]]
 
-=SCRUM=
+=SCRUM(in Entwicklung)=
 ==Sprints==
 # [[Sprint - Kurztext]]
 # [[Sprint - Kurztext]]
