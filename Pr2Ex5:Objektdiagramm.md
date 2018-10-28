@@ -2,7 +2,7 @@
 ## Objektdiagramm zu gegebener Beschreibung
 Assignee: Lange // Reviewer: Hahn
 
-Abgelegt unter: [Git Repository](https://github.com/sweIhm-ws2018-19/skillproject-di-3/tree/master/UML/pr2Ex5)
+Abgelegt unter: [Git Repository](https://github.com/sweIhm-ws2018-19/skillproject-di-3/tree/master/UML/praktikum2)
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/2)
 ```
