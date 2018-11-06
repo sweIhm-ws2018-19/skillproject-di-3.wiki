@@ -1,5 +1,5 @@
 __FORCETOC__
-=Willkommen auf der Wiki-Seite der Gruppe Di-31!=
+=Willkommen auf der Wiki-Seite der Gruppe Di-3!=
 Wir entwickeln einen Amazon Alexa Skill dessen Funktion sich darauf konzentriert, dem User bei der Findung eines passendes Kochrezeptes zu helfen.
 
 Der Grund für unser Bebstreben einer solchen Umsetzung war es, dass sich in der Küche oftmals die Situation ergibt, mal eben keine Hand frei zu haben und so auf bequeme und einfache Weise ein gewünschtes Rezept zu finden.
