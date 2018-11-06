@@ -1,9 +1,11 @@
 Archivseite der UML-Aufgaben
 
 =Praktikumsaufgaben=
+
 ==Praktikum2==
 # [[Pr2Ex4:Quelltext]]
 # [[Pr2Ex5:Objektdiagramm]]
+
 ==Praktikum3==
 # [[Pr3Ex1:Anwendungsfalldiagramm]]
 # [[Pr3Ex2:Aktivitätsdiagramm]]
