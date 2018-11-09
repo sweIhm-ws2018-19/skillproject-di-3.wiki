@@ -1,8 +1,8 @@
 __FORCETOC__
 =Willkommen auf der Wiki-Seite der Gruppe Di-3!=
-Wir entwickeln einen Amazon Alexa Skill dessen Funktion sich darauf konzentriert, dem User bei der Findung eines passendes Kochrezeptes zu helfen.
+Wir entwickeln im Rahmen der Lehrveranstaltung "Softwareengineering" einen Amazon Alexa Skill dessen Funktion sich darauf konzentrieren, dem User bei der Findung eines Rezeptes aus einem individuellen Kochbuches zu helfen.
 
-Der Grund für unser Bebstreben einer solchen Umsetzung war es, dass sich in der Küche oftmals die Situation ergibt, mal eben keine Hand frei zu haben und so auf bequeme und einfache Weise ein gewünschtes Rezept zu finden.
+Die Idee dahinter war, dass sich in der Küche oftmals die Situation ergibt, mal eben keine Hand frei zu haben und so auf bequeme und einfache Weise ein gewünschtes Rezept aufrufen zu können.
 
 Zur Entwicklung des Projekts wird eine agile Methode der Softwareentwicklung verwendet. Diese wird in den folgenden Sprints weiter definiert.
 =Sprints=
