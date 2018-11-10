@@ -3,7 +3,6 @@ __NOTOC__
 =[[Home]]=
 
 ==Alexa Skill "(Ver)Kocht"==
-* [[Systemidee]]
 * [[Product Backlog]]
 * [[User Stories]]
 * Sprints
