@@ -49,17 +49,17 @@ Im Sprint0 ging es darum, sich auf den Projektbeginn vorzubereiten. Hierbei wurd
 
 |Name der User Story|User Story|Akzeptanzkriterien|
 |---|---|---|
-|Rezeptkategorien vorlesen|Als User will ich das mir der Skill die vorhandenen Kategorien vorliest, um daraus eine auswählen zu können.|*|
-|Rezept favorisieren|Als User will ich ein Rezept auswählen, um es zu bewerten.|*|
-|Rezept auswählen|Als User will ich ein Rezept anhand eines Kriteriums auswählen.|*|
-|Favoriten auswählen|Als User will ich ein Rezept aus meiner Favoritenliste auswählen.|*|
-|direkt eingeben|Als User will ich ein Rezept mittels direkter Eingabe auswählen.|*|
-|Kategorie auswählen|Als User will ich ein Rezept anhand gegebener Kategorien auswählen.|*|
-|Rezeptschritte vorlesen|Als User will ich das mir der Skill die Schritte eines Rezepts vorliest.|*|
-|Rezept modifizieren|Als User will ich ein Rezept auswählen, um es zu modifieren.|*|
-|Menge|Als User will ich ein Rezept aufgrund einer gegebenen Menge einer Zutat modifizieren, um eine angepasste Zutatenliste zu erhalten.|*|
-|Personenanzahl|Als User will ich ein Rezept aufgrund abweichender Anzahl an Personen modifizieren, um eine angepasste Zutatenliste zu erhalten.|*|
-|Timer-Funktion|Als User will ich das mir der Skill die hinterlegte Wartezeit vermittelt.|*|
+|Rezeptkategorien vorlesen|Als User will ich das mir der Skill die vorhandenen Kategorien vorliest, um daraus eine auswählen zu können.|* Vorlesen aller vorhandenen Kategorien|
+|Rezept favorisieren|Als User will ich ein Rezept auswählen, um es zu bewerten.|* Erfolgreiches Speichern eines Rezepts|
+|Rezept auswählen|Als User will ich ein Rezept anhand eines Kriteriums auswählen.|* Rückgabe des gewählten Rezepts<br>* Speichern des Rezepts|
+|Favoriten auswählen|Als User will ich ein Rezept aus meiner Favoritenliste auswählen.|* Rückgabe des gewählten Rezepts|
+|direkt eingeben|Als User will ich ein Rezept mittels direkter Eingabe auswählen.|* Rückgabe des gewählten Rezepts|
+|Kategorie auswählen|Als User will ich ein Rezept anhand gegebener Kategorien auswählen.|* Rückgabe des gewählten Rezepts|
+|Rezeptschritte vorlesen|Als User will ich das mir der Skill die Schritte eines Rezepts vorliest.|* Vorlesen der Schritte in richter Reihenfolge|
+|Rezept modifizieren|Als User will ich ein Rezept auswählen, um es zu modifieren.|* Rückgabe des modifizierten Rezepts<br>* Speichern des Rezepts|
+|Menge|Als User will ich ein Rezept aufgrund einer gegebenen Menge einer Zutat modifizieren, um eine angepasste Zutatenliste zu erhalten.|* Rückgabe des korrekt modifizierten Rezepts|
+|Personenanzahl|Als User will ich ein Rezept aufgrund abweichender Anzahl an Personen modifizieren, um eine angepasste Zutatenliste zu erhalten.|* Rückgabe des korrekt modifizierten Rezepts|
+|Timer-Funktion|Als User will ich das mir der Skill die hinterlegte Wartezeit vermittelt.|* Einhalten der Zeit|
 
 ## Fachklassendiagramm
 
