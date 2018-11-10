@@ -6,7 +6,7 @@ __NOTOC__
 * [[Sprint100#product-backlog-und-user-stories | Product Backlog]]
 * [[Sprint100#product-backlog-und-user-stories | User Stories]]
 * Sprints
-** [[Sprint100--]]
+** [[Sprint100-- | Sprint0]]
 ** [[Sprint1]]
 ** [[Sprint2]]
 ** [[Sprint3]]
