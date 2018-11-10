@@ -1,6 +1,6 @@
 # Praktikum 2, Aufgabe 5
 ## Objektdiagramm zu gegebener Beschreibung
-Assignee: Lange // Reviewer: Hahn
+Assignee: langehm // Reviewer: Plugsocket
 
 Abgelegt unter: [Git Repository](https://github.com/sweIhm-ws2018-19/skillproject-di-3/tree/master/UML/praktikum2)
 
