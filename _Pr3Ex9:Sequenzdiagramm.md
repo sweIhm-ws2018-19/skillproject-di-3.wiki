@@ -2,7 +2,7 @@
 ## Sequenzdiagramm zur Aktion drucken() in Dokument1 aus Aufgabe 8 
 Abgelegt unter: [Git Repository](https://github.com/sweIhm-ws2018-19/skillproject-di-3/tree/master/UML/praktikum3)
 
-Assignee: Uhrig // Reviewer: Lange
+Assignee: carnesirone // Reviewer: langehm
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/12)
 
