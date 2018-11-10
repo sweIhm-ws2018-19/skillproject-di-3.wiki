@@ -1,9 +1,11 @@
-=[[Home|Home]]=
+__NOTOC__
 
-==Alexa Skill -(Ver)Kocht-==
-===Product Backlog===
+=[[Home]]=
 
-===User Stories===
+==Alexa Skill "(Ver)Kocht"==
+===[[Product Backlog]]===
+
+===[[User Stories]]===
 
 ===Sprints===
 # [[Sprint0]]
