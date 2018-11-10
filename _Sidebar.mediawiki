@@ -3,8 +3,8 @@ __NOTOC__
 =[[Home]]=
 
 ==[https://github.com/sweIhm-ws2018-19/skillproject-di-3/projects/1 Alexa Skill "(Ver)Kocht"]==
-* [[Sprint0#product-backlog | Product Backlog]]
-* [[Sprint0#user-stories | User Stories]]
+* [https://github.com/sweIhm-ws2018-19/skillproject-di-3/wiki/Sprint0#product-backlog Product Backlog]
+* [https://github.com/sweIhm-ws2018-19/skillproject-di-3/wiki/Sprint0#user-stories User Stories]
 * Sprints
 ** [[Sprint0]]
 ** [[Sprint1]]
