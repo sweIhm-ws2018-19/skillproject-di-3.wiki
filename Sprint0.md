@@ -7,13 +7,13 @@ Im Sprint0 ging es darum, sich auf den Projektbeginn vorzubereiten. Hierbei wurd
 
 [zum Prototypen auf getstoryline.com](https://getstoryline.com/shared/projects/c580db699080ab42b6f0cc62eadb9ee7b335f005)
 
-![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/UML/sprint0/AlexaSkillPrototyp.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint0/AlexaSkillPrototyp.png)
 
 ## Anwendungsfalldiagramm
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/15)
 
-![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/UML/sprint0/AlexaSkillAnwendungsfall.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint0/AlexaSkillAnwendungsfall.png)
 
 ## Beschreibung der Anwendungsfälle
 
@@ -33,6 +33,6 @@ Im Sprint0 ging es darum, sich auf den Projektbeginn vorzubereiten. Hierbei wurd
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/19)
 
-![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/UML/sprint0/AlexaSkillFachklassendiagramm.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint0/AlexaSkillFachklassendiagramm.png)
       
 
