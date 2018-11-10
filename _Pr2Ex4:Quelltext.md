@@ -2,7 +2,7 @@
 ## Source Code für ein gegebenes Klassendiagramm 
 Abgelegt unter: [Git Repository](https://github.com/sweIhm-ws2018-19/skillproject-di-3/tree/master/UML/praktikum2/pr2Ex4)
 
-Assignee: Nikoliai // Reviewer: Uhrig
+Assignee: nikoliai // Reviewer: carnesirone
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/1)
 ```
