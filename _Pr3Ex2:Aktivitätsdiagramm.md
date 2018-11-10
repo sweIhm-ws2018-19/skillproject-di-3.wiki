@@ -2,7 +2,7 @@
 ## Notationselemente anhand Liste für Aktivitätsdiagramme
 Abgelegt unter: [Git Repository](https://github.com/sweIhm-ws2018-19/skillproject-di-3/tree/master/UML/praktikum3)
 
-Assignee: Lange // Reviewer: Nikoliai
+Assignee:langehm // Reviewer: nikoliai
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/3)
 
