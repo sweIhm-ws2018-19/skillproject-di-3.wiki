@@ -2,7 +2,7 @@
 ## Objektdiagramm anhand eines Klassendiagramms
 Abgelegt unter: [Git Repository](https://github.com/sweIhm-ws2018-19/skillproject-di-3/tree/master/UML/praktikum3)
 
-Assignee: Hahn // Reviewer: Uhrig
+Assignee: Plugsocket // Reviewer: carnesirone
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/9)
 
