@@ -2,7 +2,7 @@
 ## Aktivitätsdiagramm anhand eines Anwendungsfalls
 Abgelegt unter: [Git Repository](https://github.com/sweIhm-ws2018-19/skillproject-di-3/tree/master/UML/praktikum3)
 
-Assignee: Nikoliai // Reviewer: Hahn
+Assignee: nikoliai // Reviewer: Plugsocket
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/10)
 
