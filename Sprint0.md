@@ -15,6 +15,20 @@ Im Sprint0 ging es darum, sich auf den Projektbeginn vorzubereiten. Hierbei wurd
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/UML/sprint0/AlexaSkillAnwendungsfall.png)
 
+## Beschreibung der Anwendungsfälle
+
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/16)
+
+//Text folgt
+
+## Product Backlog
+
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/12)
+
+## User Stories
+
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/18)
+
 ## Fachklassendiagramm
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/19)
