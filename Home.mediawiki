@@ -5,8 +5,3 @@ Wir entwickeln im Rahmen der Lehrveranstaltung "Softwareengineering" einen Amazo
 Die Idee dahinter war, dass sich in der Küche oftmals die Situation ergibt, mal eben keine Hand frei zu haben und so auf bequeme und einfache Weise ein gewünschtes Rezept aufrufen zu können.
 
 Zur Entwicklung des Projekts wird eine agile Methode der Softwareentwicklung verwendet. Diese wird in den folgenden Sprints weiter definiert.
-=Sprints=
-# [[Sprint0]]
-# [[Sprint1]]
-# [[Sprint2]]
-# [[Sprint3]]
