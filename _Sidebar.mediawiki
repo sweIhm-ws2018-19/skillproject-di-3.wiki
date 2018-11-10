@@ -3,14 +3,12 @@ __NOTOC__
 =[[Home]]=
 
 ==Alexa Skill "(Ver)Kocht"==
-===[[Product Backlog]]===
-
-===[[User Stories]]===
-
-===Sprints===
-# [[Sprint0]]
-# [[Sprint1]]
-# [[Sprint2]]
-# [[Sprint3]]
+* [[Product Backlog]]
+* [[User Stories]]
+* Sprints
+** [[Sprint0]]
+** [[Sprint1]]
+** [[Sprint2]]
+** [[Sprint3]]
 
 
