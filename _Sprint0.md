@@ -73,6 +73,6 @@ Im Sprint0 ging es darum, sich auf den Projektbeginn vorzubereiten. Hierbei wurd
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/19)
 
-![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint0/AlexaSkillFachklassendiagramm.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint0/AnalyseKlassenmodell.png)
       
 
