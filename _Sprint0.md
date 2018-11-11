@@ -2,9 +2,9 @@ Inhaltsverzeichnis
 1. [Beschreibung](#Beschreibung)
 2. [getstoryline-Prototyp](#getstoryline-Prototyp)
 3. [Anwendungsfalldiagramm](#Anwendungsfalldiagramm)
-4. [Beschreibung der Anwendungsfälle](Beschreibung-der-Anwendungsfälle)
-5. [Product Backlog und User Stories](Product-Backlog-und-User-Stories)
-6. [Fachklassendiagramm](Fachklassendiagramm)
+4. [Beschreibung der Anwendungsfälle](#Beschreibung-der-Anwendungsfälle)
+5. [Product Backlog und User Stories](#Product-Backlog-und-User-Stories)
+6. [Fachklassendiagramm](#Fachklassendiagramm)
 
 # Beschreibung
 Im Sprint0 ging es darum, sich auf den Projektbeginn vorzubereiten. Hierbei wurden ein Anwendungsfalldiagramm erstellt, sowie ein Product Backlog definiert. Hinzu kamen das Erstellen von User Stories, die im weiteren Verlauf im Project eingeteilt wurden und für die spätere Zuweisung an einen Sprint verwendet werden können. Zu guter Letzt wurde ein Fachklassenmodell entwickelt.
