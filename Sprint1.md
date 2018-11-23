@@ -13,6 +13,8 @@ Im Sprint 1 gilt es die aus dem Sprint-Planning Meeting verteilten Aufgaben chro
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/36)
 
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/AnalyseKlassenmodell%20(1).png)
+      
 Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale Implementierung der User-Stories genutzt.
  
 ## Rezeptkategorien vorlesen
