@@ -1,6 +1,7 @@
 Inhaltsverzeichnis 
 1. [Sprint-Planning-Meeting](#Sprint-Planning-Meeting)
 2. [Fachklassendiagramm](#Fachklassendiagramm)
+3. [User Story: Rezeptkategorien vorlesen](#Rezeptkategorien vorlesen)
 
 # Sprint-Planning-Meeting
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/33)
@@ -13,3 +14,6 @@ Im Sprint 1 gilt es die aus dem Sprint-Planning Meeting verteilten Aufgaben chro
 
 Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale Implementierung der User-Stories genutzt.
  
+# Rezeptkategorien vorlesen
+
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/20)
