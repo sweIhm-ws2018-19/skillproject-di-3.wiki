@@ -1,5 +1,5 @@
 Inhaltsverzeichnis 
-1. [Sprint-Planning Meeting](#Sprint-Planning-Meeting)
+1. [Sprint-Planning-Meeting](#Sprint-Planning-Meeting)
 2. [Fachklassendiagramm](#Fachklassendiagramm)
 
 # Sprint-Planning-Meeting
