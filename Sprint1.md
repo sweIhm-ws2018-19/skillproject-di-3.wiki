@@ -3,7 +3,7 @@ Inhaltsverzeichnis
 2. [Fachklassendiagramm](#Fachklassendiagramm)
 3. [User Story: Rezeptkategorien vorlesen](##Rezeptkategorien-vorlesen)
 
-# Sprint-Planning-Meeting
+# Sprint-Planning Meeting
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/33)
 
 Im Sprint 1 gilt es die aus dem Sprint-Planning Meeting verteilten Aufgaben chronologisch abzuarbeiten. Die Aufgaben umfassen zum einen, die Erstellung eines ersten sehr rudimentären Release, der es ermöglicht, das Programm an Endgeräten zu öffnen. Weiterhin sollen bereits erste funktionale Implementierungen erstellt werden, hierzu wurde ein Teil der User-Stories zugewiesen.
