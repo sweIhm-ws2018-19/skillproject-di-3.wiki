@@ -2,6 +2,7 @@ Inhaltsverzeichnis
 1. [Sprint-Planning-Meeting](#Sprint-Planning-Meeting)
 2. [Fachklassendiagramm](#Fachklassendiagramm)
 3. [User Story: Rezeptkategorien vorlesen](##Rezeptkategorien-vorlesen)
+4. [User Story: Kategorie auswählen](##Kategorie-auswählen)
 
 # Sprint-Planning Meeting
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/33)
@@ -17,3 +18,7 @@ Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale 
 ## Rezeptkategorien vorlesen
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/20)
+
+## Kategorie auswählen
+
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/28)
