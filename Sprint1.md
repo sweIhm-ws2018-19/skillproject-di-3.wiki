@@ -1,21 +1,21 @@
 Inhaltsverzeichnis 
 1. [Sprint-Planning-Meeting](#Sprint-Planning-Meeting)
-2. [Programm Einstieg](#Programm-Einstieg)
-3. [Fachklassendiagramm](#Fachklassendiagramm)
-4. [User Story: Rezeptkategorien vorlesen](##Rezeptkategorien-vorlesen)
-5. [User Story: Kategorie auswählen](##Kategorie-auswählen)
+2. [Programm Einstieg](##Programm-Einstieg)
+3. [Fachklassendiagramm](##Fachklassendiagramm)
+4. [User Story: Rezeptkategorien vorlesen](###Rezeptkategorien-vorlesen)
+5. [User Story: Kategorie auswählen](###Kategorie-auswählen)
 
 # Sprint-Planning Meeting
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/33)
 
 Im Sprint 1 gilt es die aus dem Sprint-Planning Meeting verteilten Aufgaben chronologisch abzuarbeiten. Die Aufgaben umfassen zum einen, die Erstellung eines ersten sehr rudimentären Release, der es ermöglicht, das Programm an Endgeräten zu öffnen. Weiterhin sollen bereits erste funktionale Implementierungen erstellt werden, hierzu wurde ein Teil der User-Stories zugewiesen.
 
-# Programm Einstieg
+## Programm Einstieg
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/37)
 
 In diesem Teil wurden die Rahmenbedingugen (**Handler**) so angepasst, dass wir den Alexa Skill für unser später vollständiges Programm starten können.
 
-# Fachklassendiagramm
+## Fachklassendiagramm
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/36)
 
@@ -23,10 +23,10 @@ In diesem Teil wurden die Rahmenbedingugen (**Handler**) so angepasst, dass wir 
       
 Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale Implementierung der User-Stories genutzt.
  
-## Rezeptkategorien vorlesen
+### Rezeptkategorien vorlesen
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/20)
 
-## Kategorie auswählen
+### Kategorie auswählen
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/28)
