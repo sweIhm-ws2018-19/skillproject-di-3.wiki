@@ -4,6 +4,7 @@ Inhaltsverzeichnis
 3. [Fachklassendiagramm](##Fachklassendiagramm)
 4. [User Story: Rezeptkategorien vorlesen](###Rezeptkategorien-vorlesen)
 5. [User Story: Kategorie auswählen](###Kategorie-auswählen)
+6. [User Story: Direkt eingeben](###Direkt-eingeben)
 
 # Sprint-Planning Meeting
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/33)
@@ -32,3 +33,7 @@ Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale 
 ### Kategorie auswählen
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/28)
+
+### Direkt eingeben
+
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/27)
