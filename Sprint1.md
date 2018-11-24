@@ -27,6 +27,8 @@ Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale 
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/20)
 
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/TellMeCategoriesIntent_sequence%20diagram.png)
+
 ### Kategorie auswählen
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/28)
