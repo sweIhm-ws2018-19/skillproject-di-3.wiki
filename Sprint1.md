@@ -20,7 +20,7 @@ In diesem Teil wurden die Rahmenbedingugen (**Handler**) so angepasst, dass wir 
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/36)
 
-![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/AnalyseKlassenmodell%20(1).png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/AnalyseKlassenmodell.png)
       
 Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale Implementierung der User-Stories genutzt.
  
@@ -37,3 +37,5 @@ Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale 
 ### Direkt eingeben
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/27)
+
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectRecipeByName_sequenceDiagram.png)
