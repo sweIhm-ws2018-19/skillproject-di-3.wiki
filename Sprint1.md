@@ -46,6 +46,11 @@ Im Folgenden sind die einzelnen User-Stories beschrieben, Ideen und Anregungen w
 |---|---|---|
 |Rezeptkategorien vorlesen|Als User will ich das mir der Skill die vorhandenen Kategorien vorliest, um daraus eine auswählen zu können.|* Vorlesen aller vorhandenen Kategorien|
 
+Samples: 
+* "welche Kategorien gibt es"
+* "was für Kategorien stehen zur Auswahl"
+* "sag mir alle Kategorien"
+
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/TellMeCategoriesIntent_sequence%20diagram.png)
 
 ### (Kategorie auswählen)
@@ -68,6 +73,11 @@ Im Folgenden sind die einzelnen User-Stories beschrieben, Ideen und Anregungen w
 |---|---|---|
 |direkt eingeben|Als User will ich ein Rezept mittels direkter Eingabe auswählen.|* Rückgabe des gewählten Rezepts|
 
+Samples:
+* "ich möchte direkt ein Rezept auswählen"
+* "Rezeptnamen sagen"
+* "zur Namenauswahl"
+
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectRecipeByName_sequenceDiagram.png)
 
 ### Favoriten auswählen
@@ -77,5 +87,10 @@ Im Folgenden sind die einzelnen User-Stories beschrieben, Ideen und Anregungen w
 |Name der User Story|User Story|Akzeptanzkriterien|
 |---|---|---|
 |Favoriten auswählen|Als User will ich ein Rezept aus meiner Favoritenliste auswählen.|* Rückgabe des gewählten Rezepts|
+
+Samples:
+* "ich möchte meine Favoriten vorlesen lassen"
+* "welche Favoriten kann ich wählen"
+* "lese mir meine Favoriten vor"
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectRecipeByFavorite_SequenceDiagram.png)
