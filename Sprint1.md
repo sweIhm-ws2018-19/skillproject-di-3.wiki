@@ -30,7 +30,7 @@ Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale 
 
 ## User-Stories
 
-Im Folgenden sind die einzelnen User-Stories beschrieben, Ideen und Anregungen wurden jedoch zuvor und währenddessen besprochen.
+Im Folgenden sind die einzelnen User-Stories beschrieben, Ideen und Anregungen wurden jedoch zuvor und währenddessen besprochen.--
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/34)
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/35)
