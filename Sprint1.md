@@ -5,6 +5,7 @@ Inhaltsverzeichnis
 4. [User Story: Rezeptkategorien vorlesen](###Rezeptkategorien-vorlesen)
 5. [User Story: Kategorie auswählen](###Kategorie-auswählen)
 6. [User Story: Direkt eingeben](###Direkt-eingeben)
+7. [User Story: Favoriten auswählen](###Favoriten-auswählen)
 
 # Sprint-Planning Meeting
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/33)
@@ -36,6 +37,8 @@ Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale 
 
 ### Kategorie auswählen
 
+|Name der User Story|User Story|Akzeptanzkriterien|
+|---|---|---|
 |Kategorie auswählen|Als User will ich ein Rezept anhand gegebener Kategorien auswählen.|* Rückgabe des gewählten Rezepts|
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/28)
@@ -44,8 +47,18 @@ Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale 
 
 ### Direkt eingeben
 
+|Name der User Story|User Story|Akzeptanzkriterien|
+|---|---|---|
 |direkt eingeben|Als User will ich ein Rezept mittels direkter Eingabe auswählen.|* Rückgabe des gewählten Rezepts|
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/27)
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectRecipeByName_sequenceDiagram.png)
+
+### Favoriten auswählen
+
+|Name der User Story|User Story|Akzeptanzkriterien|
+|---|---|---|
+|Favoriten auswählen|Als User will ich ein Rezept aus meiner Favoritenliste auswählen.|* Rückgabe des gewählten Rezepts|
+
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/26)
