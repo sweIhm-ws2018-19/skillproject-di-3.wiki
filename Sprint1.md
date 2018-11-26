@@ -34,7 +34,7 @@ Im Folgenden sind die einzelnen User-Stories beschrieben, Ideen und Anregungen w
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/34)
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/35)
 
-Alt-H2
+...
 
 ### Rezeptkategorien vorlesen
 
