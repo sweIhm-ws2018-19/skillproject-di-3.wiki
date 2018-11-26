@@ -29,38 +29,38 @@ Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale 
  
 ### Rezeptkategorien vorlesen
 
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/20)
+
 |Name der User Story|User Story|Akzeptanzkriterien|
 |---|---|---|
 |Rezeptkategorien vorlesen|Als User will ich das mir der Skill die vorhandenen Kategorien vorliest, um daraus eine auswählen zu können.|* Vorlesen aller vorhandenen Kategorien|
-
-[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/20)
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/TellMeCategoriesIntent_sequence%20diagram.png)
 
 ### Kategorie auswählen
 
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/28)
+
 |Name der User Story|User Story|Akzeptanzkriterien|
 |---|---|---|
 |Kategorie auswählen|Als User will ich ein Rezept anhand gegebener Kategorien auswählen.|* Rückgabe des gewählten Rezepts|
-
-[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/28)
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectCategory_sequenceDiagram.png)
 
 ### Direkt eingeben
 
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/27)
+
 |Name der User Story|User Story|Akzeptanzkriterien|
 |---|---|---|
 |direkt eingeben|Als User will ich ein Rezept mittels direkter Eingabe auswählen.|* Rückgabe des gewählten Rezepts|
-
-[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/27)
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectRecipeByName_sequenceDiagram.png)
 
 ### Favoriten auswählen
 
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/26)
+
 |Name der User Story|User Story|Akzeptanzkriterien|
 |---|---|---|
 |Favoriten auswählen|Als User will ich ein Rezept aus meiner Favoritenliste auswählen.|* Rückgabe des gewählten Rezepts|
-
-[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/26)
