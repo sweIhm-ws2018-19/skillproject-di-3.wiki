@@ -48,7 +48,7 @@ Im Folgenden sind die einzelnen User-Stories beschrieben, Ideen und Anregungen w
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/TellMeCategoriesIntent_sequence%20diagram.png)
 
-### ~~Kategorie auswählen~~
+### ~Kategorie auswählen~
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/28)
 
