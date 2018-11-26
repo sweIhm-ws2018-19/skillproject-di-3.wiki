@@ -1,8 +1,8 @@
 Inhaltsverzeichnis 
 1. [Sprint-Planning-Meeting](#Sprint-Planning-Meeting)
-2. [Programm Einstieg](##Programm-Einstieg)
-3. [Fachklassendiagramm](##Fachklassendiagramm)
-4. [User-Stories](##User-Stories)
+2. [Programm Einstieg](#Programm-Einstieg)
+3. [Fachklassendiagramm](#Fachklassendiagramm)
+4. [User-Stories](#User-Stories)
 5. [User Story: Rezeptkategorien vorlesen](###Rezeptkategorien-vorlesen)
 6. [User Story: Kategorie auswählen](###Kategorie-auswählen)
 7. [User Story: Direkt eingeben](###Direkt-eingeben)
