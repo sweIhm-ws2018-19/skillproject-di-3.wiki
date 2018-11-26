@@ -58,7 +58,7 @@ Im Folgenden sind die einzelnen User-Stories beschrieben, Ideen und Anregungen w
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectCategory_sequenceDiagram.png)
 
-*Diese User-Story wurde bedauenswerterweise im Rahmen des Sprint 1 nicht vollständig implementiert, zwar wurde der interne Code, ein Sequenzdiagramm sowie eine Testabdeckung geschrieben, jedoch fehlen die zugehörigen Intenthandler sowie die JSON Implementierung.* 
+*Diese User-Story wurde bedauenswerterweise im Rahmen des Sprint 1 nicht vollständig implementiert, zwar wurde der interne Code, ein Sequenzdiagramm sowie eine Testabdeckung geschrieben, jedoch fehlen die zugehörigen Intenthandler sowie die JSON Implementierung. Infolgedessen wandert das zugehörige Issue zurück in den Product-Backlog und wird im nächsten Sprint vervollständigt* 
 
 ### Direkt eingeben
 
