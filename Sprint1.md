@@ -74,9 +74,10 @@ Samples:
 |direkt eingeben|Als User will ich ein Rezept mittels direkter Eingabe auswählen.|* Rückgabe des gewählten Rezepts|
 
 Samples:
-* "ich möchte direkt ein Rezept auswählen"
-* "Rezeptnamen sagen"
-* "zur Namenauswahl"
+* "Ich möchte das Rezept {Recipe} anhören"
+* "Ich hätte gerne das Rezept {Recipe}"
+* "Kannst du das Rezept {Recipe} vorlesen"
+* "Ich möchte {Recipe} kochen"
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectRecipeByName_sequenceDiagram.png)
 
