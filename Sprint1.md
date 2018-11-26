@@ -36,11 +36,15 @@ Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale 
 
 ### Kategorie auswählen
 
+|Kategorie auswählen|Als User will ich ein Rezept anhand gegebener Kategorien auswählen.|* Rückgabe des gewählten Rezepts|
+
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/28)
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectCategory_sequenceDiagram.png)
 
 ### Direkt eingeben
+
+|direkt eingeben|Als User will ich ein Rezept mittels direkter Eingabe auswählen.|* Rückgabe des gewählten Rezepts|
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/27)
 
