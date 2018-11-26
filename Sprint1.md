@@ -64,3 +64,5 @@ Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale 
 |Name der User Story|User Story|Akzeptanzkriterien|
 |---|---|---|
 |Favoriten auswählen|Als User will ich ein Rezept aus meiner Favoritenliste auswählen.|* Rückgabe des gewählten Rezepts|
+
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectRecipeByFavorite_SequenceDiagram.png)
