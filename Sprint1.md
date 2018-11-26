@@ -2,10 +2,11 @@ Inhaltsverzeichnis
 1. [Sprint-Planning-Meeting](#Sprint-Planning-Meeting)
 2. [Programm Einstieg](##Programm-Einstieg)
 3. [Fachklassendiagramm](##Fachklassendiagramm)
-4. [User Story: Rezeptkategorien vorlesen](###Rezeptkategorien-vorlesen)
-5. [User Story: Kategorie auswählen](###Kategorie-auswählen)
-6. [User Story: Direkt eingeben](###Direkt-eingeben)
-7. [User Story: Favoriten auswählen](###Favoriten-auswählen)
+4. [User-Stories](##User-Stories)
+5. [User Story: Rezeptkategorien vorlesen](###Rezeptkategorien-vorlesen)
+6. [User Story: Kategorie auswählen](###Kategorie-auswählen)
+7. [User Story: Direkt eingeben](###Direkt-eingeben)
+8. [User Story: Favoriten auswählen](###Favoriten-auswählen)
 
 # Sprint-Planning Meeting
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/33)
@@ -26,7 +27,15 @@ In diesem Teil wurden die Rahmenbedingugen (**Handler**) so angepasst, dass wir 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/AnalyseKlassenmodell.png)
       
 Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale Implementierung der User-Stories genutzt.
- 
+
+## User-Stories
+
+Im Folgenden sind die einzelnen User-Stories beschrieben, Ideen und Anregungen wurden jedoch zuvor und währenddessen besprochen.
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/34)
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/35)
+
+Alt-H2
+
 ### Rezeptkategorien vorlesen
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/20)
