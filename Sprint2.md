@@ -65,6 +65,7 @@ Samples:
 * "Sage mir das Rezept fuer {Number} Personen",
 * "Sage mir das Rezept fuer {Number} Person",
 * "Ich möchte das Rezept fuer {Number} alleine kochen"
+
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint2/SetNumberOfPeopleIntentHandler.png)
 
 ### Kategorie auswählen
@@ -76,3 +77,9 @@ Samples:
 |Kategorie auswählen|Als User will ich ein Rezept anhand gegebener Kategorien auswählen.|* Rückgabe des gewählten Rezepts|
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectCategory_sequenceDiagram.png)
+
+Samples:
+* "Filter nach Kategorie {Category}",
+* "Ich haette gerne Rezpte der Kategoire {Category}",
+* "Sage mir alle Rezepte der Kategorie {Category}",
+* "Kannst du die Rezepte der Kategire {Category} vorlesen"
