@@ -3,8 +3,8 @@ Inhaltsverzeichnis
 2. [Optimierung der Response Sätze](#Optimierung-der-Response-Sätze)
 3. [User-Stories](#User-Stories)
 4. [User Story: Menge](#Menge (Rezept modifizieren))
-5. [User Story: Personenanzahl)(#Personenanzahl)
-6. [User Story: Kategorie auswählen)(#Kategorie-auswählen)
+5. [User Story: Personenanzahl](#Personenanzahl)
+6. [User Story: Kategorie auswählen](#Kategorie-auswählen)
 
 
 # Sprint-Planning Meeting
