@@ -3,14 +3,15 @@ Inhaltsverzeichnis
 2. [Optimierung der Response Sätze](#Optimierung-der-Response-Sätze)
 3. [User-Stories](#User-Stories)
 4. [User Story: Menge](#Menge (Rezept modifizieren))
-5. [User Story: Personenanzahl](#Personenanzahl)
-6. [User Story: Kategorie auswählen](#Kategorie-auswählen)
+5. [User Story: Rezeptschritte vorlesen](#Rezeptschritte-vorlesen)
+6. [User Story: Personenanzahl](#Personenanzahl)
+7. [User Story: Kategorie auswählen](#Kategorie-auswählen)
 
 
 # Sprint-Planning Meeting
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/33)
 
-Im Sprint 1 gilt es die aus dem Sprint-Planning Meeting verteilten Aufgaben chronologisch abzuarbeiten. Die Aufgaben umfassen weitere User Stories zu implementieren und den Skill zu erweitern.
+Im Sprint 2 gilt es die aus dem Sprint-Planning Meeting verteilten Aufgaben chronologisch abzuarbeiten. Die Aufgaben umfassen weitere User Stories zu implementieren und den Skill zu erweitern.
 
 **Sprintziel:** Der Einstieg in das Programm an Endgeräten, die Implementierung sowie Testung von 4 User-Stories. Erstellung der zu den User-Stories zugehörigen Sequenzdiagrammen.
 
@@ -51,6 +52,23 @@ Samples:
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint2/ModifyRecipeByUnitsIntent_sequence%20diagram.png)
 
+
+### Rezeptschritte vorlesen
+
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/24)
+
+|Name der User Story|User Story|Akzeptanzkriterien|
+|---|---|---|
+|Rezeptschritte vorlesen|Als User will ich das mir der Skill die Schritte eines Rezepts vorliest.|* Vorlesen der Schritte in richter Reihenfolge|
+
+Samples: 
+* "weiter"
+* "kannst du mir die Rezeptschritte sagen"
+* "welche Schritte muss ich befolge"
+* "was fuer Schritte sind wichtig"
+
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint2/Sequenzdiagramm_Rezeptschritte_vorlesen.png)
+
 ### Personenanzahl
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/29)
@@ -66,6 +84,8 @@ Samples:
 * "Sage mir das Rezept fuer {Number} Person",
 * "Ich möchte das Rezept fuer {Number} alleine kochen"
 
+Leider blieb diese UserStory in diesem Sprint unerledigt.
+
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint2/SetNumberOfPeopleIntentHandler.png)
 
 ### Kategorie auswählen
@@ -76,10 +96,12 @@ Samples:
 |---|---|---|
 |Kategorie auswählen|Als User will ich ein Rezept anhand gegebener Kategorien auswählen.|* Rückgabe des gewählten Rezepts|
 
+Leider blieb diese UserStory in diesem Sprint unerledigt.
+
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectCategory_sequenceDiagram.png)
 
 Samples:
 * "Filter nach Kategorie {Category}",
-* "Ich haette gerne Rezpte der Kategoire {Category}",
+* "Ich haette gerne Rezpte der Kategorie {Category}",
 * "Sage mir alle Rezepte der Kategorie {Category}",
-* "Kannst du die Rezepte der Kategire {Category} vorlesen"
+* "Kannst du die Rezepte der Kategorie {Category} vorlesen"
