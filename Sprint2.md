@@ -88,7 +88,7 @@ Samples:
 * "Sage mir das Rezept fuer {Number} Person",
 * "Ich möchte das Rezept fuer {Number} alleine kochen"
 
-*Leider blieb diese UserStory in diesem Sprint unerledigt. Begründung siehe User-Story "Personenanzahl"*
+*Leider blieb diese UserStory in diesem Sprint unerledigt. Begründung siehe User-Story "Kategorie auswählen"*
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint2/SetNumberOfPeopleIntentHandler.png)
 
