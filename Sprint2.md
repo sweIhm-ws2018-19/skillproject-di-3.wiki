@@ -109,3 +109,5 @@ Samples:
 * "Ich haette gerne Rezpte der Kategorie {Category}",
 * "Sage mir alle Rezepte der Kategorie {Category}",
 * "Kannst du die Rezepte der Kategorie {Category} vorlesen"
+
+*Diese User-Story wurde bedauernswerterweise genauso wie die User-Story "Personenanzahl" nicht erfolgreich während des zweiten Sprints abgeschlossen, da es im Rahmen der Toolchain derartige Ausfälle gab, dass bis kurz vir Ende nicht getestet werden konnte und daher die Implementierung dieser Methode vorerst auf dem Branch bleibt*
