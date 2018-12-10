@@ -88,7 +88,7 @@ Samples:
 * "Sage mir das Rezept fuer {Number} Person",
 * "Ich möchte das Rezept fuer {Number} alleine kochen"
 
-*Leider blieb diese UserStory in diesem Sprint unerledigt. Begründung siehe User-Story "Kategorie auswählen"*
+Diese UserStory blieb in diesem Sprint unerledigt.
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint2/SetNumberOfPeopleIntentHandler.png)
 
@@ -108,4 +108,4 @@ Samples:
 * "Sage mir alle Rezepte der Kategorie {Category}",
 * "Kannst du die Rezepte der Kategorie {Category} vorlesen"
 
-*Diese User-Story wurde bedauernswerterweise genauso wie die User-Story "Personenanzahl" nicht erfolgreich während des zweiten Sprints abgeschlossen, da es im Rahmen der Toolchain derartige Ausfälle gab, dass bis kurz vor Ende nicht getestet werden konnte und daher die Implementierung dieser Methode vorerst auf dem Branch bleibt*
+Diese User-Story wurde genauso wie die User-Story "Personenanzahl" nicht erfolgreich während des zweiten Sprints abgeschlossen.
