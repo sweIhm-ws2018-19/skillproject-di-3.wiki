@@ -20,10 +20,6 @@ Im Sprint 2 gilt es die aus dem Sprint-Planning Meeting verteilten Aufgaben chro
 
 Zur besseren Übersicht und Wartbarkeit der Responsesätze wurde eine Klasse "PhrasesForAlexa" implementiert, die alle Responsesätze für den Skill beinhaltet und somit von einer Stelle aus gewartet werden können.
 
-Die aktuell geringe Testabdeckung bei Sonarqube lässt sich dadurch erklären, dass das übliche Testen  mithilfe von JUnit Tests, die alle unsere Teammitglieder gut beherrschen, bei den meisten Issues unmöglich war. Die Grundlage unserer Implementierung bilden die Handler-Klassen, die sich mithilfe von JUnit Tests nicht testen lassen. Die Arbeit mit Mock-Objekten, die es ermöglichen, Handler zu testen, wurde zwar angefangen,  aber es bleiben immer noch ungeklärte Problemstellen, die leider auch in der Praktikumsstunde nicht vollständig behoben werden konnten. 
- Des Weiteren sind wir zu der Schlussfolgerung gekommen, dass die Aufgabe, gute Testmethoden mithilfe von Mockobjeckten zu implementieren, viel Zeit in Anspruch nimmt, weil dafür viel neuer Stoff bearbeitet werden muss. Da diese Aufgabe von uns als ziemlich aufwändig eingeschätzt wurde, sind wir zu der Schlussfolgerung gekommen, dass sie sich parallel mit den von uns für den zweite nSprint gestellten Programmieraufgaben nicht erfüllen lässt. Für den nächten Sprint möchten wir daher ein separates Issue erstellen, der ausschließlich dem Testen mithilfe von Mockobjekten gewidmet ist. 
-Nichtdestotrotz wurden die Issues selbstverständlich getestet. Das Testing wurde aber meist dynamisch über die Alexa Seite implementert und wird deswegen bei der Statischen Analyse bei Sonarcube nicht mitberücksichtigt.
-
 ## Fachklassendiagramm
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/45)
@@ -35,6 +31,10 @@ Das überarbeite Fachklassendiagramm wird als Orientierung für die funktionale 
 ## User-Stories
 
 Im Folgenden sind die einzelnen User-Stories beschrieben, Ideen und Anregungen wurden jedoch zuvor und währenddessen besprochen.
+
+Die aktuell geringe Testabdeckung bei Sonarqube lässt sich dadurch erklären, dass das übliche Testen  mithilfe von JUnit Tests, die alle unsere Teammitglieder gut beherrschen, bei den meisten Issues unmöglich war. Die Grundlage unserer Implementierung bilden die Handler-Klassen, die sich mithilfe von JUnit Tests nicht testen lassen. Die Arbeit mit Mock-Objekten, die es ermöglichen, Handler zu testen, wurde zwar angefangen,  aber es bleiben immer noch ungeklärte Problemstellen, die leider auch in der Praktikumsstunde nicht vollständig behoben werden konnten. 
+ Des Weiteren sind wir zu der Schlussfolgerung gekommen, dass die Aufgabe, gute Testmethoden mithilfe von Mockobjeckten zu implementieren, viel Zeit in Anspruch nimmt, weil dafür viel neuer Stoff bearbeitet werden muss. Da diese Aufgabe von uns als ziemlich aufwändig eingeschätzt wurde, sind wir zu der Schlussfolgerung gekommen, dass sie sich parallel mit den von uns für den zweite nSprint gestellten Programmieraufgaben nicht erfüllen lässt. Für den nächten Sprint möchten wir daher ein separates Issue erstellen, der ausschließlich dem Testen mithilfe von Mockobjekten gewidmet ist. 
+Nichtdestotrotz wurden die Issues selbstverständlich getestet. Das Testing wurde aber meist dynamisch über die Alexa Seite implementert und wird deswegen bei der Statischen Analyse bei Sonarcube nicht mitberücksichtigt.
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/42)
 
