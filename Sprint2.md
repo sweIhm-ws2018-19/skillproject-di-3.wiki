@@ -88,7 +88,7 @@ Samples:
 * "Sage mir das Rezept fuer {Number} Person",
 * "Ich möchte das Rezept fuer {Number} alleine kochen"
 
-Leider blieb diese UserStory in diesem Sprint unerledigt.
+*Leider blieb diese UserStory in diesem Sprint unerledigt. Begründung siehe User-Story "Personenanzahl"*
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint2/SetNumberOfPeopleIntentHandler.png)
 
@@ -99,8 +99,6 @@ Leider blieb diese UserStory in diesem Sprint unerledigt.
 |Name der User Story|User Story|Akzeptanzkriterien|
 |---|---|---|
 |Kategorie auswählen|Als User will ich ein Rezept anhand gegebener Kategorien auswählen.|* Rückgabe des gewählten Rezepts|
-
-Leider blieb diese UserStory in diesem Sprint unerledigt.
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint1/SelectCategory_sequenceDiagram.png)
 
