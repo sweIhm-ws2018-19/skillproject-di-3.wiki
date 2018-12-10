@@ -51,7 +51,7 @@ Nichtdestotrotz wurden die Issues selbstverständlich getestet. Das Testing wurd
 |Menge|Als User will ich ein Rezept aufgrund einer gegebenen Menge einer Zutat modifizieren, um eine angepasste Zutatenliste zu erhalten.|* Rückgabe des korrekt modifizierten Rezepts|
 
 Samples: 
-* "{Zutat} anpassen"
+* "{Zutat} auf {Menge} anpassen"
 * "kann ich ein Rezept nach Zutaten aendern"
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint2/ModifyRecipeByUnitsIntent_sequence%20diagram.png)
