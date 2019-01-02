@@ -1,8 +1,8 @@
 Inhaltsverzeichnis 
 1. [Sprint-Planning-Meeting](#Sprint-Planning-Meeting)
 2. [Abschlusspräsentation](#Abschlusspräsentation)
-3. [User Stories](#User-Stories)
-3.1 [Personenanzahl](#Personenanzahl)
+3. [User Stories](#User-Stories)  
+3.1 [Personenanzahl](#Personenanzahl)  
 3.2 [Kategorie auswählen](#Kategorie-auswählen)
 
 # Sprint-Planning Meeting
