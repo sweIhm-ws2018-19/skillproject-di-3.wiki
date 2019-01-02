@@ -7,7 +7,7 @@ Inhaltsverzeichnis
 
 # Sprint-Planning Meeting
 
-Im dritten und letzten Sprint gilt es ein abgerundetes Programm zu erstellen, welches ausgiebig getestet und weitestgehend fehlerfrei funktioniert. Dieses wird dann im Rahmen einer Abschlusspräsentation vorgestellt.
+Im dritten und letzten Sprint gilt es ein abgerundetes Programm zu erstellen, welches ausgiebig getestet wurde und weitestgehend fehlerfrei funktioniert. Dieses wird dann im Rahmen einer Abschlusspräsentation vorgestellt. Bei den Tests kommen im dritten Sprint vor allem die [Mockito-Tests](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/52) hinzu, mit welchem die Handler als Ganzes getestet werden können. 
 
 **Sprintziel:** Alle übrig geblieben User-Stories vervollständigen, diese Testen und das Ganze bzgl. Konventionen und Funktionalität abrunden.
 
