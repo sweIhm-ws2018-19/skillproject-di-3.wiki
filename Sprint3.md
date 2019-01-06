@@ -102,8 +102,8 @@ Samples:
 |---|---|---|
 |Rezept favorisieren|Als User will ich ein Rezept auswählen, um es zu bewerten.|* Erfolgreiches Speichern eines Rezepts|
 
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint2/SaveRecipeToFavoriteHandler.png)
+
 * "ich moechte ein Rezept favorisieren"
 * "ich habe einen Favoriten"
 * "speicherst du einen Favorit fuer mich"
-
-![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint2/SaveRecipeToFavoriteHandler.png)
