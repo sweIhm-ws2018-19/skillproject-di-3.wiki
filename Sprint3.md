@@ -26,11 +26,13 @@ Innerhalb dieser Präsentation werden ein [Anwendunsfalldiagramm](https://github
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/52)
 
-Um nicht nur die einzelnen Funktionalitäten des Kochbuchs zu testen, sondern ganze Handler, werden Mockito Tests hinzugefügt.
+Um nicht nur die einzelnen Funktionalitäten des Kochbuchs zu testen, sondern ganze Handler, wurden Mockito Tests hinzugefügt.
 
 ## Sonarqube
 
 [zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/55)
+
+Sonarqube ist eine Plattform für statische Code-Analyse.
 
 ## User Stories
 
@@ -90,4 +92,18 @@ Samples:
 |---|---|---|
 |Rezept modifizieren|Als User will ich ein Rezept auswählen, um es zu modifieren.|* Rückgabe des modifizierten Rezepts<br>* Speichern des Rezepts|
 
+
+
 ### Rezept favorisieren
+
+[zum Issue](https://github.com/sweIhm-ws2018-19/skillproject-di-3/issues/22)
+
+|Name der User Story|User Story|Akzeptanzkriterien|
+|---|---|---|
+|Rezept favorisieren|Als User will ich ein Rezept auswählen, um es zu bewerten.|* Erfolgreiches Speichern eines Rezepts|
+
+* "ich moechte ein Rezept favorisieren"
+* "ich habe einen Favoriten"
+* "speicherst du einen Favorit fuer mich"
+
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-3/blob/master/sprint_ressources/sprint2/SaveRecipeToFavoriteHandler.png)
