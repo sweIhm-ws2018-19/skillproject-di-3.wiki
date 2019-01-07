@@ -8,7 +8,8 @@ Inhaltsverzeichnis
 5.2 [Kategorie auswählen](#Kategorie-auswählen)  
 5.3 [Favoriten auswählen](#Favoriten-auswählen)  
 5.4 [Rezept modifizieren](#Rezept-modifizieren)  
-5.5 [Rezept favorisieren](#Rezept-favorisieren)
+5.5 [Rezept favorisieren](#Rezept-favorisieren)  
+5.6 [Zutatenliste vorlesen](#Zutatenliste vorlesen)
 
 # Sprint-Planning Meeting
 
@@ -107,3 +108,17 @@ Samples:
 * "ich moechte ein Rezept favorisieren"
 * "ich habe einen Favoriten"
 * "speicherst du einen Favorit fuer mich"
+
+
+### Zutatenliste vorlesen
+
+*Diese User Story wurde anstelle der Timer-Funktion hinzugefügt*
+
+|Name der User Story|User Story|Akzeptanzkriterien|
+|---|---|---|
+|Rezept favorisieren|Als User will ich dich Zutatenliste auswählen, um alle Zutaten in ihrer Menge zu erhalten|* Erfolgreiche Rückgabe der Zutatenliste|
+
+* "welche Zutaten brauche ich",
+* "was fuer Zutaten werden benoetigt",
+* "sag mir alle Zutaten",
+* "Zutatenliste vorlesen"
