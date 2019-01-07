@@ -9,7 +9,7 @@ Inhaltsverzeichnis
 5.3 [Favoriten auswählen](#Favoriten-auswählen)  
 5.4 [Rezept modifizieren](#Rezept-modifizieren)  
 5.5 [Rezept favorisieren](#Rezept-favorisieren)  
-5.6 [Zutatenliste vorlesen](#Zutatenliste vorlesen)
+5.6 [Zutatenliste vorlesen](#Zutatenliste-vorlesen)
 
 # Sprint-Planning Meeting
 
